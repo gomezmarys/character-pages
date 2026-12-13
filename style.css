@@ -1,0 +1,10 @@
+/* so any card with class "dead" turns dark */
+.dead {
+  background-color: #4a4a4a;
+  color: white;
+}
+
+/* "descendant selector": only images INSIDE a .dead card go gray */
+.dead img {
+  filter: grayscale(100%);
+}
