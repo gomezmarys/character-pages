@@ -22,6 +22,17 @@ async function loadPage() {
     }
     const data = await response.json();
     console.log(data);
+
+    //part 5  the how many pages part 826 characters / 20 is 42 ish rounded
+    const totalPages = Math.ceil(data.info.count / 20);
+
+    pageLabel.textContent = `Page ${page} of ${totalPages}`;
+
+    //disabling buttons ovi after reaching 42 or totalPages
+
+    nextButton.disabled = page === totalPages;
+    prevButton.disabled = page === 1;
+
     statusText.textContent = "";
     showCards(data.results);
   } catch (error) {
