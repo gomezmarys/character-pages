@@ -63,3 +63,15 @@ function showCards(characters) {
 }
 
 loadPage(); // has to stay last
+
+function nextPage() {
+  page = page + 1;
+  loadPage();
+}
+function prevPage() {
+  page = page - 1;
+  loadPage();
+}
+// run the function based o whatever is clicked
+nextButton.addEventListener("click", nextPage);
+prevButton.addEventListener("click", prevPage);
