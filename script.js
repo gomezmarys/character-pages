@@ -1,3 +1,4 @@
+// Test disabling by changing 1 to 41
 let page = 1;
 //one const per id
 const statusText = document.getElementById("status");
